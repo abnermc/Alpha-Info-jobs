@@ -22,9 +22,8 @@ const useFilters = () => {
   // Funcionan leyendo los query params de la URL y estableciendolos como estado inicial, luego se actualizan cuando el usuario interactua
   const [textFilter, setTextFilter] = useState(() => searchParams.get('text') || '')  
   const [currentPage, setCurrentPage] = useState(() =>{
-    //const params = new URLSearchParams(window.location.search)
     const page = Number(searchParams.get('page'))
-    return Number.isNaN(page) ? page : 1
+    return !Number.isNaN(page) && page >= 1 ? page : 1
   })
 
   const [jobs, setJobs] = useState([])

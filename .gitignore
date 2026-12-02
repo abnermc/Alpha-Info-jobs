@@ -1,0 +1,23 @@
+# Dependencias y builds
+node_modules/
+**/node_modules/
+dist/
+**/dist/
+build/
+
+# Variables de entorno y secretos
+.env
+.env.*
+**/.env
+**/.env.*
+
+# Vercel y logs
+.vercel/
+**/.vercel/
+*.log
+npm-debug.log*
+pnpm-debug.log*
+
+# Sistema / IDE
+.DS_Store
+Thumbs.db

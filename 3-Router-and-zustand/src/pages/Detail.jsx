@@ -14,7 +14,7 @@ function JobSection({title, content}){
                 {title}
             </h2>
             <div 
-                className={`styles.sectionContent prose`} 
+                className={`${styles.sectionContent} prose`} 
                 dangerouslySetInnerHTML={{__html:html}}
             >
             </div>
@@ -94,7 +94,7 @@ export default function JobDetail(){
             <div className={styles.container}>
                 <nav className={styles.breadcrumb}>
                     <Link
-                        href="/Search"
+                        href="/search"
                         className={styles.breadcrumbButton}
                     >       
                     Empleos         
