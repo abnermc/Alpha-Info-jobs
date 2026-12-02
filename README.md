@@ -32,7 +32,7 @@ npm run preview
 
 ## Despliegue en Vercel (Frontend)
 
-1. Importar este repositorio (`abnermc/Info-jobs`) en [Vercel](https://vercel.com/new).
+1. Importar este repositorio (`abnermc/Alpha-Info-jobs`) en [Vercel](https://vercel.com/new).
 2. Configurar **Root Directory:** `3-Router-and-zustand`.
 3. **Framework Preset:** `Vite` (`Build Command: npm run build`, `Output Directory: dist`).
 4. Desplegar (el archivo `3-Router-and-zustand/vercel.json` ya gestiona los rewrites de React Router).
